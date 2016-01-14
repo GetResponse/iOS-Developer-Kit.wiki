@@ -1,0 +1,2 @@
+# GetResponseAPI iOS SDK
+GetResponseAPI is an API wrapper for the [GetResponse API 3.0](https://apidocs.getresponse.com/en/v3) that allows you to use basic API methods such as listning, adding, and removing contacts as well as fetching the list of your campaigns.
